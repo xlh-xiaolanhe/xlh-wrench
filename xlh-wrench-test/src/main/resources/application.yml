@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: xlh-wrench-test-app
+  profiles:
+    active: dev
